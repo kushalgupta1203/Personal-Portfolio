@@ -71,7 +71,7 @@ const Hero = () => {
 
           <p className="text-white/90 text-[15px] md:text-[17px]
           leading-7 md:leading-8 text-justify">
-            I'm a Software Engineer who builds scalable software,
+            I&apos;m a Software Engineer who builds scalable software,
             intelligent applications, and data-driven systems, turning
             complex problems into reliable products.
           </p>
@@ -97,7 +97,7 @@ const Hero = () => {
 
           <p className="text-white text-[15px] md:text-[17px]
           leading-7 md:leading-8 text-justify">
-            I'm open to{" "}
+            I&apos;m open to{" "}
             <span className="text-purple font-semibold">
               Software Engineering, Backend, and AI/ML opportunities
             </span>
