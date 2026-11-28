@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 // import Experience from "@/components/SkillSet";
 // import RecentProjects from "@/components/RecentProjects";
 // import { FloatingNav } from "@/components/ui/FloatingNavbar";
-import EducationInstitute from "@/components/EducationInstitute";
+// import EducationInstitute from "@/components/EducationInstitute";
 
 const Home = () => {
   return (
