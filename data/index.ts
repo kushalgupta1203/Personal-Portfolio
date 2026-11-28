@@ -196,21 +196,21 @@ export const socialMedia = [
     img: "/git.svg",
     url: "https://github.com/kushalgupta1203",
   },
-  {
-    id: 2,
-    img: "/twit.svg",
-    url: "https://twitter.com/kushalgupta1203",
-  },
+  // {
+  //   id: 2,
+  //   img: "/twit.svg",
+  //   url: "https://twitter.com/kushalgupta1203",
+  // },
   {
     id: 3,
     img: "/link.svg",
     url: "https://www.linkedin.com/in/kushalgupta1203",
   },
-  {
-    id: 4,
-    img: "/linktree.png",
-    url: "https://linktr.ee/kushalgupta1203",
-  },
+  // {
+  //   id: 4,
+  //   img: "/linktree.png",
+  //   url: "https://linktr.ee/kushalgupta1203",
+  // },
   {
     id: 5,
     img: "/gmail.png",
