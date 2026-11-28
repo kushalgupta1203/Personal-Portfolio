@@ -2,19 +2,19 @@
 import React, { useState } from "react";
 import Lottie from "react-lottie";
 import { socialMedia } from "@/data";
-import { FlipWords } from "./ui/FlipWords";
+// import { FlipWords } from "./ui/FlipWords";
 import MagicButton from "./MagicButton";
 import animationData from "@/data/confetti.json";
 import { IoCopyOutline } from "react-icons/io5";
 
 // Footer Component
 const Footer: React.FC = () => {
-  const wordArrays = [
-    ["But", "you", "know", "the", "business.."],
-    ["and", "I", "know", "the", "chemistry."],
-    ["I'm", "thinking,", "maybe.."],
-    ["You", "and", "I", "could", "partner", "up."],
-  ];
+  // const wordArrays = [
+  // ["But", "you", "know", "the", "business.."],
+  // ["and", "I", "know", "the", "chemistry."],
+  // ["I'm", "thinking,", "maybe.."],
+  // ["You", "and", "I", "could", "partner", "up."],
+  // ];
 
   const [copiedButton, setCopiedButton] = useState<'email' | 'phone' | null>(null);
 
@@ -44,7 +44,7 @@ const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="w-full pt-20 pb-10 relative" id="contact">
+    <footer className="w-full pt-6 pb-10 relative" id="contact">
       {/* Background grid */}
       <div className="w-full absolute left-0 -bottom-72 min-h-96">
         <img src="/footer-grid.svg" alt="grid" className="w-full h-full opacity-50" />
@@ -52,14 +52,14 @@ const Footer: React.FC = () => {
 
       {/* Centered content */}
       <div className="flex flex-col items-center text-center">
-        <div className="h-[3rem] flex justify-center items-center px-4">
+        {/* <div className="h-[3rem] flex justify-center items-center px-4">
           <div className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl xl:text-6xl mx-auto font-normal text-neutral-600 dark:text-neutral-400">
             <FlipWords words={wordArrays} />
           </div>
-        </div>
+        </div> */}
 
         {/* "Let's connect" heading */}
-        <h1 className="heading lg:max-w-[45vw] mt-16 text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-neutral-900 dark:text-neutral-100">
+        <h1 className="heading lg:max-w-[45vw] text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-neutral-900 dark:text-neutral-100">
           Let&apos;s <span className="text-purple">connect</span>
         </h1>
       </div>

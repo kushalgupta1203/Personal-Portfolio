@@ -21,9 +21,9 @@ const Home = () => {
         </div>
         {/* <div className="mb-20000"><Experience /></div> */}
         {/* <div className="mb-20000"><RecentProjects /></div> */}
-        <div className="mb-20000">
+        {/* <div className="mb-20000">
           <EducationInstitute />
-        </div>
+        </div> */}
         {/* <div className="mb-20000"><Approach /></div> */}
         <Footer />
       </div>
