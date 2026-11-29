@@ -63,7 +63,7 @@ const Hero = () => {
         {/* Experience */}
         <p className="mt-2 text-sm md:text-base
         text-white/60 tracking-wide text-left">
-          1.5+ Years of Professional Experience
+          2 Years of Professional Experience
         </p>
 
         {/* Introduction */}
